@@ -123,7 +123,7 @@ func (a *Archiver) Rollback(mappings []Mapping) *RollbackResult {
 		switch {
 		case err == nil:
 			res.Removed = append(res.Removed, m.Dest)
-		case err == os.ErrNotExist:
+		case errors.Is(err, os.ErrNotExist):
 			res.Missing = append(res.Missing, m.Dest)
 		default:
 			res.Failed[m.Dest] = err
