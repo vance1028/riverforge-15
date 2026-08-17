@@ -1,0 +1,16 @@
+{
+  "source_dir": "./collections",
+  "output_dir": "./archive",
+  "manifest_path": "./manifest.csv",
+  "naming_template": "{{.Edition}}/{{.Author}}/{{.WorkNumber}}.{{.Ext}}",
+  "allowed_formats": ["jpg", "jpeg", "png", "tif", "tiff"],
+  "min_width": 800,
+  "min_height": 600,
+  "overwrite": false,
+  "report_path": "./report.json",
+  "state_path": "./.archivist/state.json",
+  "audit_log_path": "./.archivist/audit.jsonl",
+  "dry_run": true,
+  "concurrency": 4,
+  "retry_errors": []
+}
